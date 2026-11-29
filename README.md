@@ -1,6 +1,8 @@
 # Prompt as Stratified Interface: Reproducibility Artifact
 
-This is the public, reproducibility artifact accompanying **“Prompt as Stratified Interface: Decomposing Label-Mediated Effects in Chinese-English NLI”** by Hua Zhao, Zhiqing Yang, and Michelle Mingyue Gu.
+This repository accompanies **“Prompt as Stratified Interface: Decomposing Label-Mediated Effects in Chinese-English NLI”** by Hua Zhao, Zhiqing Yang, and Michelle Mingyue Gu. The paper appears in the proceedings of the ORACLE workshop at EMNLP 2026.
+
+[Paper on ACL Anthology](https://aclanthology.org/2026.oracle-main.35/) · [DOI 10.18653/2026.oracle-main.35](https://doi.org/10.18653/2026.oracle-main.35) · [Citation](#citation)
 
 ## What is included
 
@@ -40,3 +42,31 @@ Accuracy can be computed as the mean of `correct == True` over the relevant rows
 ## Dataset reconstruction note
 
 The sample files provide identifiers only, not the original dataset. Users who obtain XNLI through its original distribution channel can use `source_pair_id`, `example_id`, and `input_language` to reproduce sample membership without this artifact redistributing dataset text.
+
+## Citation
+
+Cite the published workshop paper. [Download ACL BibTeX](https://aclanthology.org/2026.oracle-main.35.bib)
+
+```bibtex
+@inproceedings{zhao-etal-2026-prompt,
+    title = "Prompt as Stratified Interface: Decomposing Label-Mediated Effects in {C}hinese-{E}nglish {NLI}",
+    author = "Zhao, Hua  and
+      Yang, Zhiqing  and
+      Gu, Michelle Mingyue",
+    editor = "Ranaldi, Leonardo  and
+      Pucci, Giulia  and
+      Ranaldi, Federico  and
+      Valentino, Marco  and
+      Birch, Alexandra  and
+      Zanzotto, Fabio Massimo",
+    booktitle = "The Proceedings of the Workshop on Open Reasoning Across Cultures Languages ({ORACLE})",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.oracle-main.35/",
+    doi = "10.18653/2026.oracle-main.35",
+    pages = "515--533",
+    ISBN = "979-8-89176-483-5"
+}
+```

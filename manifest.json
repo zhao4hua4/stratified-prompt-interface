@@ -4,6 +4,8 @@
   "manuscript_version_scope": "stratified_interface_v18_camera_ready.tex",
   "repository": "https://github.com/zhao4hua4/stratified-prompt-interface",
   "repository_branch": "main",
+  "paper_url": "https://aclanthology.org/2026.oracle-main.35/",
+  "paper_doi": "10.18653/2026.oracle-main.35",
   "dataset_text_included": false,
   "api_keys_included": false,
   "scripts_included": false,
@@ -87,7 +89,9 @@
     }
   ],
   "sha256": {
-    "README.md": "b1abfad61d8bdee9a7bd9341ea89618c61822f8bc802b8cde2bec4fc69991aa4",
+    "CITATION.cff": "811f28a730b9165237f9ca1222ebe4874b73d5204ee267069ce1049b145c629d",
+    "README.md": "2a90d1a4029a085ebd674142309546c0fb56c85a54a61f6ee5e0cce7a95360fc",
+    "citation.bib": "dca1fc4e41b6bef2f1f8afd88b30f86efb1daeaac17cba9d90f10cf01136fea0",
     "config/abc_mappings.json": "d30e9d55529416927e052c9608ac623569ab4262d3a18072a02a42bd4af7e334",
     "config/api_and_model_config.json": "16f4c77e6a5e5dc6834798215c450887fc098f28b52b61852873aafb1fbde272",
     "config/prompt_version_ids.json": "0ed692d5922feb120b0764986a7a5465bbfaa6be175e1baed6ca261c64d52e2b",
