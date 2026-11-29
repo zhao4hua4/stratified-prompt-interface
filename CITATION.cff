@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the published ORACLE workshop paper."
+title: "Prompt as Stratified Interface: Reproducibility Artifact"
+type: dataset
+authors:
+  - family-names: Zhao
+    given-names: Hua
+  - family-names: Yang
+    given-names: Zhiqing
+  - family-names: Gu
+    given-names: Michelle Mingyue
+repository-artifact: "https://github.com/zhao4hua4/stratified-prompt-interface"
+preferred-citation:
+  type: conference-paper
+  title: "Prompt as Stratified Interface: Decomposing Label-Mediated Effects in Chinese-English NLI"
+  authors:
+    - family-names: Zhao
+      given-names: Hua
+    - family-names: Yang
+      given-names: Zhiqing
+    - family-names: Gu
+      given-names: Michelle Mingyue
+  editors:
+    - family-names: Ranaldi
+      given-names: Leonardo
+    - family-names: Pucci
+      given-names: Giulia
+    - family-names: Ranaldi
+      given-names: Federico
+    - family-names: Valentino
+      given-names: Marco
+    - family-names: Birch
+      given-names: Alexandra
+    - family-names: Zanzotto
+      given-names: Fabio Massimo
+  year: 2026
+  month: 10
+  collection-title: "The Proceedings of the Workshop on Open Reasoning Across Cultures Languages (ORACLE)"
+  conference:
+    name: "Workshop on Open Reasoning Across Cultures & Languages (ORACLE)"
+    location: "Budapest, Hungary"
+  publisher:
+    name: "Association for Computational Linguistics"
+  start: 515
+  end: 533
+  isbn: "979-8-89176-483-5"
+  doi: "10.18653/2026.oracle-main.35"
+  url: "https://aclanthology.org/2026.oracle-main.35/"
